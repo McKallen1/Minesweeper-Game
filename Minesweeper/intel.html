@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Minesweeper</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<h1>Minesweeper</h1>
+
+	<div id="game-controls">
+		<div id="difficulty-selector">
+			<label for="difficulty">Difficulty:</label>
+			<select id="difficulty">
+				<option value="easy">Easy</option>
+				<option value="medium">Medium</option>
+				<option value="hard">Hard</option>
+				<option value="impossible">Impossible</option>
+			</select>
+			<button id="new-game-button">New Game</button>
+		</div>
+
+		<div id="flag-counter">Flags:<span id="flags-remaining"></span></div>
+		<div id="timer">Time:<span id="time-elapsed">0</span></div>
+	</div>
+
+
+
+	<div id="game-board"></div>
+	<p id="message"></p>
+
+	<script src="script.js"></script>
+</body>
+</html>
